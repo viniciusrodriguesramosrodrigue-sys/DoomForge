@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/app/.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Fontes das engines/SDL2 são baixadas por scripts/fetch_third_party.sh
+/third_party/*
+!/third_party/README.md
+
+# Gerado por scripts/build_prboom_wad.sh
+/app/src/main/assets/engines/
